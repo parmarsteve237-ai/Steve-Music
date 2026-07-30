@@ -1,0 +1,20 @@
+Steve-Music/
+│
+├── index.html
+├── manifest.json
+├── sw.js
+│
+├── css/
+│   ├── style.css
+│   ├── responsive.css
+│
+├── js/
+│   ├── app.js
+│   ├── player.js
+│
+├── assets/
+│   ├── logo.png
+│   ├── icons/
+│   │   ├── icon-192.png
+│   │   └── icon-512.png
+│   └── images/
